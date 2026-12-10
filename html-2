@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="eu">
+<head>
+    <meta charset="UTF-8">
+    <title>Osasuna - Web Sinplea</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            text-align: center;
+            margin: 0;
+        }
+
+        header {
+            background-color: #D91A2A; /* Gorria */
+            color: white;
+            padding: 20px;
+        }
+
+        section {
+            background-color: white;
+            margin: 20px auto;
+            padding: 20px;
+            max-width: 600px;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: #0A1D37; /* Urdin iluna */
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        footer {
+            background-color: #0A1D37;
+            color: white;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>C.A. OSASUNA</h1>
+        <p>Beti Gorri!</p>
+    </header>
+
+    <section>
+        <h2>Nor gara?</h2>
+        <p>Osasuna 1920an Iruñean sortutako futbol taldea da. Bere izenak "osasuna" eta "indarra" esan nahi du.</p>
+    </section>
+
+    <section>
+        <h2>Sadar Estadioa</h2>
+        <p>Gure etxea Iruñean dago eta 23.576 ikusleentzako lekua du.</p>
+    </section>
+
+    <section>
+        <h2>Hurrengo Partida</h2>
+        <ul>
+            <li><strong>Taldeak:</strong> Osasuna vs Aurkaria</li>
+            <li><strong>Eguna:</strong> Igandea, 18:30ean</li>
+            <li><strong>Lekua:</strong> Sadar Estadioa</li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>Aupa Osasuna! - 2026</p>
+    </footer>
+
+</body>
+</html>
