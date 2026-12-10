@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="eu">
+<head>
+    <meta charset="UTF-8">
+    <title>Osasuna Informatika - informatika.osasuna.eus</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f0f0;
+            text-align: center;
+            margin: 0;
+        }
+
+        header {
+            background-color: #0A1D37; /* Urdin iluna */
+            color: white;
+            padding: 25px;
+            border-bottom: 5px solid #D91A2A; /* Marra gorria */
+        }
+
+        .azpidomeinua {
+            background-color: #D91A2A;
+            padding: 5px 12px;
+            border-radius: 5px;
+            font-family: monospace;
+            font-size: 14px;
+        }
+
+        section {
+            background-color: white;
+            margin: 20px auto;
+            padding: 20px;
+            max-width: 600px;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: #D91A2A;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        li {
+            margin: 10px 0;
+        }
+
+        a {
+            display: inline-block;
+            background-color: #D91A2A;
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+
+        footer {
+            background-color: #0A1D37;
+            color: white;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <span class="azpidomeinua">informatika.osasuna.eus</span>
+        <h1>OSASUNA INFORMATIKA SAILA</h1>
+        <p>Teknologia eta berrikuntza gorritxoa</p>
+    </header>
+
+    <section>
+        <h2>Zer egiten dugu?</h2>
+        <p>Klubeko sistema informatikoak, webgunea eta Sadar estadioko sareak kudeatzen ditugu.</p>
+    </section>
+
+    <section>
+        <h2>Gure Zerbitzuak</h2>
+        <ul>
+            <li><strong>Sareak eta Wi-Fi:</strong> Konexioa Sadarren eta Taxoaren.</li>
+            <li><strong>Web eta App:</strong> Bazkideentzako plataforma digitalak.</li>
+            <li><strong>Datuen Analisia:</strong> Jokalarien estatistikak eta errendimendua.</li>
+            <li><strong>Zibersegurtasuna:</strong> Klubeko datuen babesa.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Laguntza Teknikoa</h2>
+        <p>Arazorik al duzu sistemarekin? Jarri gurekin harremanetan.</p>
+        <a href="mailto:informatika@osasuna.eus">Idatzi mezu bat</a>
+    </section>
+
+    <footer>
+        <p>Osasuna Informatika · Iruñea · 2026</p>
+    </footer>
+
+</body>
+</html>
